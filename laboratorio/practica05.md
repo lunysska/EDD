@@ -24,3 +24,7 @@ Al finalizar la práctica, el estudiante será capaz de:
 
 Desarrollar una estructura lineal _LinkedList_ con base en la interfaz _List_ proporcionada que permita representar y manipular datos de manera lineal a través de referencias
 permitiendo agregar, eliminar, buscar y acceder a sus elementos. Se deberá implementar como base una estructura _Node_ que almacene el elemento (E element) y tenga una referencia al siguiente nodo (Node next).
+
+Todas las estructuras se deben encontrar en la carpeta de utilidades del proyecto, porque deben estar accesibles para todos los módulos del mismo, además en caso de Node elige correctamente el nivel de acceso y justifica en el comentario de clase tu elección.
+
+Prueba el funcionamiento de tu lista de manera local en la clase LinkedList y posteriormente prueba su funcionamiento en otro módulo del proyecto como el inventario.
