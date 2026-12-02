@@ -48,10 +48,9 @@ Este curso forma parte de los complementos a desarrollar para el curso de Estruc
     1. Burbuja
     2. Inserción
     3. Selección
+    4. Heap
 <br>
 <br>
 
 [Entregables](capitulos/entregables.md)
-
-    5. Heap
        
