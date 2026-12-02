@@ -5,5 +5,7 @@
   Se debe entregar en formato .md
   en su repo en la ruta **teoria/tareaExamen1**
 
+  [Especificación](../tareas/tareaComplejidadTDAArreglosRecurPolDireccionamiento.md)
+
   Cuando la tengan lista, deben avisarme por correo para irla revisando con tiempo.
   
