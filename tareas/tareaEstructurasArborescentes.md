@@ -1,14 +1,4 @@
 # Tarea Examen3. Estructuras de datos arborescentes
-## Fechas
-### Fecha de inicio:En proceso, 2025 Fecha de fin: a tiempo antes de que termine el semestre
-
-## Lineamientos
-Debe ser entregada en el repositorio personal de cada alumno
-La elaboración es individual.
-Sólo se reciben las tareas hasta el último día marcado, antes de las 11:59 pm
-
-## Formato de Entrega
-Dentro del directorio principal de "teoria", cree otro directorio con nombre "tareaExamen3"
 
 ## Tarea Examen
 1. ¿Cuántos nodos existen en un  árbol binario completo de profundidad 10?.
