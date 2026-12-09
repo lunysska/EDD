@@ -3,10 +3,7 @@
 ## Lineamientos
 Debe ser entregada en el repositorio personal de cada alumno
 La elaboración es individual.
-Sólo se reciben las tareas hasta el último día marcado, antes de las 11:59 pm
 
-## Formato de Entrega
-Dentro del directorio principal de "teoria", cree otro directorio con nombre "tareaExamen2"
 
 ## Tarea Examen
 1. (2.5 ptos) Diseñe, en pseudocódigo, un método que reciba una lista ligada $L$
