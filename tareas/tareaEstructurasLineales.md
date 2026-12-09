@@ -1,8 +1,5 @@
 # Tarea Examen 2: Listas, Pilas, Colas y Tablas de Dispersión
 
-## Fechas
-Fecha de inicio: 14 de Marzo de 2025 Fecha de fin: 27 de Marzo de 2025
-
 ## Lineamientos
 Debe ser entregada en el repositorio personal de cada alumno
 La elaboración es individual.
